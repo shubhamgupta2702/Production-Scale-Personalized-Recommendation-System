@@ -6,7 +6,7 @@ This project demonstrates how to take a recommendation model from raw data inges
 
 ---
 
-## 🚀 Project Overview
+## 🚀 Project Overview.
 
 This system recommends books based on user-book interaction history using **Item-Based Collaborative Filtering** with **K-Nearest Neighbors (KNN)**.
 
